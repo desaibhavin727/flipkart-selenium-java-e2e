@@ -1,0 +1,9 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Flipkart E2E Suite">
+  <test name="E2E Tests">
+    <classes>
+      <class name="com.bhavin.qa.tests.FlipkartE2ETests"/>
+    </classes>
+  </test>
+</suite>
